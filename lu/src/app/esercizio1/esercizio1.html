@@ -1,0 +1,9 @@
+<div>
+    <button (click)="isloggedin = !isloggedin"><p *ngIf="isloggedin">esci</p><p *ngIf="!isloggedin">login</p></button>
+    <div *ngIf="isloggedin; else notloggedin">
+        <p>benvenuto</p>
+    </div>
+    <ng-template #notloggedin>
+        <div>Per favore, accedi al tuo account.</div>
+    </ng-template>
+</div>
